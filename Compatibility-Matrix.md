@@ -1,7 +1,6 @@
 
 # Network Filters
 
-**Features**
 
 | Feature | Supported | Note |
 |:--- |:---:|:-- |
@@ -13,12 +12,11 @@
 | `\|\|filter`, hostname anchor | ✓ | |
 | RegExp | | |
 | Pre-parsing directives | | [uBlockOrigin' Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#pre-parsing-directives) |
-
-
-**Options**
-
-| Options | Supported | Note |
-|:--- |:---:|:-- |
+| | | |
+| | | |
+| **Option** | **Supported** | **Note** |
+| | | |
+| | | |
 | `$domain` | ✓ | `\|`-separated list of domains or hostnames |
 | `$~domain` | ✓ | negated domains or hostnames |
 | `$badfilter` | ✓ | [uBlockOrigin' Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#badfilter) |
@@ -72,42 +70,26 @@
 |:---:|:---:|:--:|
 | Entities | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#entity) |
 | `:style` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#style) |
-| Scriptlet injection | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#scriptlet-injection) |
-| Procedural filters | | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#procedural-cosmetic-filters) |
+| `script:inject(...)` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#scriptlet-injection) |
+| `+js(...)` | ✓ | alias for `script:inject(...)` |
+| | | |
+| | | |
+| Procedural filters | | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#procedural-cosmetic-filters), [AgGuard's KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#extended-css-selectors-1) |
+| | | |
 | `-abp-contains` |  | https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#cosmetic-css-rules-syntax-1 |
-| `-abp-contains` |  | |
-| `-abp-contains` |  | |
+| `-abp-has` |  | |
+| `:xpath(...)` | | |
+| `:contains(...)` | | |
+| `:has(...)` | | |
+| `:has-text(...)` | | |
+| `:if(...)` | | |
+| `:if-not(...)` | | |
+| `:properties(...)` | | |
+| `:matches-css(...)` | | |
+| `:matches-css-before(...)` | | |
+| `:matches-css-after(...)` | | |
 
 //  * Adguard
- * - -abp-contains
 //    - #$# css rules (https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#cosmetic-css-rules-syntax-1)
- * - -abp-has
 //    - #@$# css rules exceptions
  * - contains
-//    - extended css (https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#extended-css-selectors-1)
- * - has
-//      - :has
- * - has-text
-//      - :if-not
- * - if
-//      - :contains
- * - if-not
-//      - :matches-css
- * - matches-css
-//      - :properties
- * - matches-css-after
-//
- * - matches-css-before
-// - -abp-contains
- * - xpath
-// - -abp-has
- */
-// - contains
-// - has
-// - has-text
-// - if
-// - if-not
-// - matches-css
-// - matches-css-after
-// - matches-css-before
-// - xpath
