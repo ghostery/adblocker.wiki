@@ -101,3 +101,19 @@
 | `:matches-css(...)` | | |
 | `:matches-css-before(...)` | | |
 | `:matches-css-after(...)` | | |
+
+***
+
+As of April 2019 the following proportion of all filters are supported:
+- *network* = 95%
+- *cosmetic* = 85%
+
+As a point of comparison, here are the same numbers for other blockers:
+
+*AdblockPlus*:
+- *network* = 96%
+- *cosmetic* = ?
+
+*Brave*:
+- *network* = 55%
+- *cosmetic* = ? (currently cosmetic filters are not applied)
