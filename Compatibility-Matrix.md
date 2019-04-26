@@ -105,15 +105,19 @@
 ***
 
 As of April 2019 the following proportion of all filters are supported:
-- *network* = 95%
-- *cosmetic* = 85%
+- *network* = 96%
+- *cosmetic* = 99%
 
 As a point of comparison, here are the same numbers for other blockers:
 
-*AdblockPlus*:
-- *network* = 96%
-- *cosmetic* = ?
+**uBlock Origin**:
+- *network* = 99%
+- *cosmetic* = 100%
 
-*Brave*:
+**AdblockPlus**:
+- *network* = 98%
+- *cosmetic* = 98%
+
+**Brave**:
 - *network* = 55%
 - *cosmetic* = ? (currently cosmetic filters are not applied)
