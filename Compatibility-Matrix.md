@@ -10,7 +10,7 @@
 | `\|filter`, left anchor | ✓ | match left of URL |
 | `filter\|`, right anchor | ✓ | match right of URL |
 | `\|\|filter`, hostname anchor | ✓ | match hostname of URL |
-| RegExp | | |
+| RegExp | ✓ | |
 | Pre-parsing directives | | [uBlockOrigin' Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#pre-parsing-directives) |
 | | | |
 | | | |
@@ -29,6 +29,7 @@
 | `$stylesheet` | ✓ | |
 | `$css` | ✓ | alias for `stylesheet` |
 | `$subdocument` | ✓ | |
+| `$frame` | ✓ | alias for `subdocument` |
 | `$xmlhttprequest` | ✓ | |
 | `$xhr` | ✓ | alias for `xmlhttprequest` |
 | `$font` | ✓ | |
@@ -53,7 +54,8 @@
 | `$elemhide` | ✓ | [using uBlockOrigin's semantics](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#not-supported) |
 | `$csp` | ✓<sup>[3](#footnote3)</sup>  | [AdGuard KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#csp) |
 | `$match-case` | ✗ | all filters are considered case insensitive |
-| `$document` | ✗ | [will not be supported](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#not-supported) |
+| `$document` | ✓ | |
+| `$doc` | ✓ | alias for `document` |
 | `$genericblock` | ✗ | [will not be supported](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#not-supported) |
 | `$collapse` | | |
 | `$content` |  | [AdGuard KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#content) |
