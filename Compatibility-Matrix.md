@@ -50,6 +50,7 @@
 | `$first-party` | ✓ | alias for `~third-party` |
 | `$1p` | ✓ | alias for `first-party` |
 | `$redirect` | ✓<sup>[2](#footnote2)</sup> | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect) |
+| `$redirect=none` | ✓ | disable specific redirect filters |
 | `$generichide` | ✓ | |
 | `$ghide` | ✓ | alias for `generichide` |
 | `$specifichide` | ✓ | |
@@ -72,7 +73,7 @@
 
 <a name="footnote1">[1]</a> Missing is proper handling of exceptions with `$important` flag but there is currently no such filter in use in popular lists.
 
-<a name="footnote2">[2]</a> Special `none` value is yet to be implemented and strict validation rules are not enforced.
+<a name="footnote2">[2]</a> Strict validation rules are not currently enforced.
 
 <a name="footnote3">[3]</a> Missing strict validation of accepted CSP values.
 
@@ -87,7 +88,8 @@
 | `entities` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#entity) |
 | `~entities` (negation) | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#entity) |
 | `:style` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#style) |
-| `+js(...)` | ✓ | alias for `script:inject(...)` |
+| `+js(...)` | ✓ | inject specific javascript code into pages |
+| `#@#+js()` | ✓ | disable scriptlet injection for a given site |
 | | | |
 | | | |
 | **HTML filters** | | [uBlockOrigin's Wiki](https://github.com/gorhill/ublock/wiki/Static-filter-syntax#html-filters), [AgGuard's KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#html-filtering-rules) |
