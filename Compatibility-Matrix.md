@@ -87,8 +87,14 @@
 | `entities` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#entity) |
 | `~entities` (negation) | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#entity) |
 | `:style` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#style) |
-| `script:inject(...)` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#scriptlet-injection) |
 | `+js(...)` | ✓ | alias for `script:inject(...)` |
+| | | |
+| | | |
+| **HTML filters** | | [uBlockOrigin's Wiki](https://github.com/gorhill/ublock/wiki/Static-filter-syntax#html-filters), [AgGuard's KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#html-filtering-rules) |
+| | | |
+| | | |
+| `^script:has-text(...)` | ✓ |  |
+| operating chaining | ✓ | only for `has-text(...)` |
 | | | |
 | | | |
 | **Procedural filters** | | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#procedural-cosmetic-filters), [AgGuard's KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#extended-css-selectors-1) |
