@@ -51,7 +51,11 @@
 | `$1p` | ✓ | alias for `first-party` |
 | `$redirect` | ✓<sup>[2](#footnote2)</sup> | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect) |
 | `$generichide` | ✓ | |
-| `$elemhide` | ✓ | [using uBlockOrigin's semantics](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#not-supported) |
+| `$ghide` | ✓ | alias for `generichide` |
+| `$specifichide` | ✓ | |
+| `$shide` | ✓ | alias for `specifichide` |
+| `$elemhide` | ✓ | |
+| `$ehide` | ✓ | alias for `elemhide` |
 | `$csp` | ✓<sup>[3](#footnote3)</sup>  | [AdGuard KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#csp) |
 | `$match-case` | ✗ | all filters are considered case insensitive |
 | `$document` | ✓ | |
