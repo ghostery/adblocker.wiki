@@ -97,7 +97,7 @@
 | | | |
 | | | |
 | `^script:has-text(...)` | ✓ |  |
-| operating chaining | ✓ | only for `has-text(...)` |
+| operators chaining | ✓ | only for `has-text(...)` |
 | | | |
 | | | |
 | **Procedural filters** | | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#procedural-cosmetic-filters), [AgGuard's KB](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#extended-css-selectors-1) |
