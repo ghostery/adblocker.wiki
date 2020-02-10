@@ -51,6 +51,7 @@
 | `$1p` | ✓ | alias for `first-party` |
 | `$redirect` | ✓<sup>[2](#footnote2)</sup> | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect) |
 | `$redirect=none` | ✓ | disable specific redirect filters |
+| `$redirect-rule` | ✓ | [uBlockOrigin's Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect-rule) |
 | `$generichide` | ✓ | |
 | `$ghide` | ✓ | alias for `generichide` |
 | `$specifichide` | ✓ | |
