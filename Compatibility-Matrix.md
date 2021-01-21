@@ -106,16 +106,19 @@
 | `-abp-contains` |  | https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#cosmetic-css-rules-syntax-1 |
 | `-abp-has` |  | |
 | `-abp-properties` | | |
-| `:xpath(...)` | | |
-| `:contains(...)` | | |
-| `:has(...)` | | |
-| `:has-text(...)` | | |
-| `:if(...)` | | |
-| `:if-not(...)` | | |
-| `:properties(...)` | | |
+| `:has(...)` | ✓ | |
+| `:has-text(...)` | ✓ | |
+| `:if(...)` | ✓ | Deprecated in favor of `:has(...)` |
+| `:if-not(...)` | | Deprecated in favor of `:not(:has(...))` |
 | `:matches-css(...)` | | |
-| `:matches-css-before(...)` | | |
 | `:matches-css-after(...)` | | |
+| `:matches-css-before(...)` | | |
+| `:min-text-length(...)` | | |
+| `:nth-ancestor(...)` | | |
+| `:upward(...)` | | |
+| `:watch-attr(...)` | | |
+| `:watch-attrs(...)` | | Deprecated in favor of `:watch-attr(...)` |
+| `:xpath(...)` | | |
 
 ***
 
