@@ -11,7 +11,7 @@
 | `filter\|`, right anchor | ✓ | match right of URL |
 | `\|\|filter`, hostname anchor | ✓ | match hostname of URL |
 | RegExp | ✓ | |
-| Pre-parsing directives | | [uBlockOrigin' Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#pre-parsing-directives) |
+| Pre-parsing directives | ✓ | [uBlockOrigin' Wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#pre-parsing-directives) |
 | | | |
 | | | |
 | **Type** | **Supported** | **Note** |
